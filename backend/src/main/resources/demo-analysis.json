@@ -1,0 +1,112 @@
+{
+  "summary": "Your resume shows clear evidence for Java, Spring Boot and REST APIs. AWS, Docker and GenAI are the strongest areas to practice before applying.",
+  "requirements": [
+    {
+      "name": "Java",
+      "importance": "REQUIRED",
+      "status": "MATCHED",
+      "jdEvidence": "Java",
+      "resumeEvidence": "Java",
+      "nextAction": "Explain a validation decision."
+    },
+    {
+      "name": "Spring Boot",
+      "importance": "REQUIRED",
+      "status": "MATCHED",
+      "jdEvidence": "Spring Boot",
+      "resumeEvidence": "Spring Boot",
+      "nextAction": "Walk through dependency injection."
+    },
+    {
+      "name": "REST APIs",
+      "importance": "REQUIRED",
+      "status": "MATCHED",
+      "jdEvidence": "REST APIs",
+      "resumeEvidence": "REST APIs",
+      "nextAction": "Demonstrate an endpoint and its tests."
+    },
+    {
+      "name": "AWS",
+      "importance": "REQUIRED",
+      "status": "NOT_EVIDENCED",
+      "jdEvidence": "AWS",
+      "resumeEvidence": null,
+      "nextAction": "Sketch a cloud deployment and access rules."
+    },
+    {
+      "name": "Docker",
+      "importance": "REQUIRED",
+      "status": "NOT_EVIDENCED",
+      "jdEvidence": "Docker",
+      "resumeEvidence": null,
+      "nextAction": "Build a reproducible image."
+    },
+    {
+      "name": "GenAI",
+      "importance": "REQUIRED",
+      "status": "NOT_EVIDENCED",
+      "jdEvidence": "GenAI",
+      "resumeEvidence": null,
+      "nextAction": "Add a structured LLM response to a small project."
+    },
+    {
+      "name": "React",
+      "importance": "PREFERRED",
+      "status": "MATCHED",
+      "jdEvidence": "React",
+      "resumeEvidence": "React",
+      "nextAction": "Explain a controlled form component."
+    }
+  ],
+  "learningPlan": [
+    {
+      "skill": "AWS",
+      "priority": "HIGH",
+      "why": "The role requires cloud fundamentals.",
+      "task": "Map a Spring Boot deployment to a VM, including ports and access rules.",
+      "doneWhen": "You can explain the network path and how you would restrict access."
+    },
+    {
+      "skill": "Docker",
+      "priority": "HIGH",
+      "why": "Containers make local builds easier to reproduce.",
+      "task": "Build a container image for a small Spring Boot API.",
+      "doneWhen": "A fresh container starts and serves a successful health check."
+    },
+    {
+      "skill": "GenAI",
+      "priority": "MEDIUM",
+      "why": "The role expects experience integrating a model.",
+      "task": "Build a fictional text classifier with a structured response.",
+      "doneWhen": "Tests cover valid output, malformed output and quota errors."
+    }
+  ],
+  "resumeSuggestions": [
+    {
+      "suggestion": "If accurate, describe a REST endpoint you implemented and the validation it performed.",
+      "reason": "This adds specificity to your existing API evidence."
+    },
+    {
+      "suggestion": "If accurate, name a JUnit test you wrote and explain the behavior it checked.",
+      "reason": "This clarifies how you verified the API."
+    }
+  ],
+  "interviewQuestions": [
+    {
+      "question": "How does Spring Boot handle a REST request?",
+      "hint": "Trace routing, validation, the service call and the response."
+    },
+    {
+      "question": "How would you lock down a small API on an AWS VM?",
+      "hint": "Explain network access, credentials and open ports."
+    },
+    {
+      "question": "What should go into your API's Docker image?",
+      "hint": "Discuss runtime dependencies, the build and secrets at runtime."
+    },
+    {
+      "question": "How would you validate an LLM's structured response?",
+      "hint": "Check the schema, field bounds and whether evidence is quoted accurately."
+    }
+  ]
+}

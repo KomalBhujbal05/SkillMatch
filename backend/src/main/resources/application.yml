@@ -1,0 +1,37 @@
+server:
+  address: 127.0.0.1
+  port: 8080
+  error:
+    include-message: never
+    include-stacktrace: never
+spring:
+  profiles:
+    default: demo
+  jackson:
+    mapper:
+      allow-coercion-of-scalars: false
+    deserialization:
+      fail-on-numbers-for-enums: true
+      fail-on-trailing-tokens: true
+  ai:
+    model:
+      chat: none
+      embedding: none
+    retry:
+      max-attempts: 1
+    chat:
+      observations:
+        log-prompt: false
+        log-completion: false
+
+    google:
+      genai:
+        api-key: ${GEMINI_API_KEY:}
+        chat:
+          enable-cached-content: false
+          options:
+            model: ${GEMINI_MODEL:}
+            temperature: 0.2
+            max-output-tokens: 8192
+            response-mime-type: application/json
+            internal-tool-execution-enabled: false
